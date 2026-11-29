@@ -55,9 +55,9 @@ export const copy: AgentsCopy = {
   list: {
     mm2h: {
       meta: {
-        title: "Licensed MM2H agents: the MOTAC register",
+        title: "MM2H agent list 2026: every MOTAC-licensed company",
         description: (n) =>
-          `All ${n} MOTAC-licensed MM2H companies, searchable by name and state, with licence numbers, validity status and contact details, cross-checked against mm2h.gov.my.`,
+          `Looking for an MM2H agent? All ${n} MOTAC-licensed MM2H companies, searchable by name and state, with licence numbers, validity status and contact details, cross-checked against mm2h.gov.my.`,
       },
       title: "Licensed MM2H agents",
       standfirst: (
@@ -156,6 +156,11 @@ export const copy: AgentsCopy = {
         <li>Fees quoted only as a single lump sum, or only verbally.</li>
         <li>Being asked to pay an individual rather than the company.</li>
       </ul>
+      <p>
+        Already holding a quote from a company on the register? Send it to us
+        through the <Link href={href("/contact/")}>contact page</Link> and we
+        will check the figures against MOTAC&apos;s fixed fees.
+      </p>
     </>
   ),
 
