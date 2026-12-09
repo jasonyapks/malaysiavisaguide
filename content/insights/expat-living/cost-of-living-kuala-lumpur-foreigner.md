@@ -110,7 +110,7 @@ You're in your sixties. You've sold up or let out your house at home, and you wa
 | **Before health cover** | **about 7,500–8,500** |
 [^2]: Rent is the middle half of 35 two-bedroom asking rents in Mont Kiara on 23 October 2026 (median RM3,000). Asking rents, not agreed rents.
 
-Whether this budget works depends on a line that isn't in the table, which is health. Past 60, insurance gets expensive and harder to buy, and every private bill carries the 6% service tax that foreigners pay. [Healthcare and insurance costs in KL](/insights/expat-living/healthcare-insurance-costs-kl-expats/) sets out the real choice.
+Whether this budget works depends on a line that isn't in the table, which is health. Past 60, insurance gets expensive and harder to buy, and every private bill carries the 6% service tax that foreigners pay.
 
 Mont Kiara may also be more than you need. Next door in Sri Hartamas, two-bedrooms list at RM3,000 to RM3,800, and further out, in areas such as Cheras, they list at around RM2,100. [Where foreigners live in Kuala Lumpur](/insights/expat-living/kl-neighbourhoods-rent-for-expats/) compares nine areas.
 

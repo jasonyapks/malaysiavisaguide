@@ -8,10 +8,10 @@ AI-maintained. Every figure in the six cost-of-living articles traces to a file 
 |---|---|---|
 | 1 | `expat-living/cost-of-living-kuala-lumpur-foreigner` (hub) | Live 23 Oct 2026 (`6b28bd9`), en / zh-hans (locked) / zh-hant |
 | 2 | `expat-living/kl-neighbourhoods-rent-for-expats` | Live 5 Nov 2026, en / zh-hans (locked) / zh-hant. Wolo Mont Kiara paragraph added at Jason's request (source: mypvip.com listing; "over half sold" is Jason's word, Nov 2026). Restore its `relatedGuides` link to the schools article when that publishes. |
-| 3 | `expat-living/healthcare-insurance-costs-kl-expats` | Publish-ready on branch `content/publish-health-schools` (9 Dec 2026), awaiting Jason's preview approval |
-| 4 | `expat-living/international-school-fees-kl` | Publish-ready on branch `content/publish-health-schools` (9 Dec 2026), awaiting Jason's preview approval |
+| 3 | `expat-living/healthcare-insurance-costs-kl-expats` | Draft, rechecked 9 Dec 2026 (MediAsas eligibility fixed from BNM FAQ). Jason published only schools on 9 Dec. On publish, restore the hub's Budget 1 link in en and zh-hans |
+| 4 | `expat-living/international-school-fees-kl` | Live 9 Dec 2026, en / zh-hans (locked) / zh-hant. Linked from the hub (Budget 2) and the rent article |
 | 5 | `expat-living/kl-daily-costs-cars-groceries-alcohol` | Draft |
-| 6 | `comparisons/kl-vs-penang-vs-johor-bahru-cost-of-living` | Draft |
+| 6 | `comparisons/kl-vs-penang-vs-johor-bahru-cost-of-living` | Draft. On publish, restore the link from the schools article ("…the difference is more than RM230,000." paragraph) in en and zh-hans — cut 9 Dec 2026 because the schools article went live first |
 
 ## Sources in `raw/cost-of-living/`
 

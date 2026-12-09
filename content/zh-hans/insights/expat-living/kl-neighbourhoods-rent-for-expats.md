@@ -11,6 +11,8 @@ relatedGuides:
     title: "外籍人士在吉隆坡的生活成本"
   - path: "/visas/mm2h/"
     title: "MM2H 第二家园计划指南"
+  - path: "/insights/expat-living/international-school-fees-kl/"
+    title: "吉隆坡与槟城国际学校学费"
 faq:
   - q: "Mont Kiara 的公寓租金是多少？"
     a: "根据2026年10月23日查阅的 PropertyGuru 房源样本，Mont Kiara 一居室要价租金的中间一半区间为RM1,750至RM2,000，两居室为RM2,800至RM3,200，三居室为RM3,500至RM5,800。三者的中位数分别为RM1,899、RM3,000和RM4,300。这些是要价租金，实际成交租金往往更低。"

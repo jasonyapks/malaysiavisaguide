@@ -20,7 +20,7 @@ faq:
   - q: "Can my child attend an international school on an MM2H dependant pass?"
     a: "Yes, but you need to apply for permission first. MOTAC's MM2H booklet lists a 'Permission to Study (Dependent)' application, processed in 14 working days, that needs the school's offer letter and proof that you've paid the enrolment fee. Apply as soon as you have the offer."
   - q: "Until what age can my children stay on my pass?"
-    a: "It depends on the pass. On MM2H, children qualify as dependants up to age 34 if unmarried. On PVIP, under 25. On Sarawak MM2H, 21 and under. On an Employment Pass, under 18. A child who ages out needs a pass of their own, usually a Student Pass for university."
+    a: "It depends on the pass. On MM2H, children qualify as dependants up to age 34 if unmarried. On PVIP, under 25. On Sarawak MM2H, 21 and under. On an Employment Pass, under 21. A child who ages out needs a pass of their own, usually a Student Pass for university."
   - q: "Which international schools in Penang are cheapest?"
     a: "Of the two Penang schools in this comparison, Dalat International School charges RM31,800 a year for Grades 1 and 2 and RM59,000 for Grades 9 to 12. Uplands charges RM31,800 for Year 1 and RM74,400 for the IB Diploma years. At primary level both charge well under half what the main Kuala Lumpur schools do."
 sources:
@@ -107,18 +107,18 @@ Two things in that table catch families out.
 
 **On MM2H, the school comes first, then the permission.** MOTAC wants the school's offer letter and proof you've paid the enrolment fee before it processes the application. So you're committing money to a school before your child's permission is approved. Allow at least three weeks between paying and the first day of term.
 
-**On an Employment Pass, your children age out at 18.** That's often the year they're taking final exams. A child who turns 18 mid-course needs a pass of their own, usually a Student Pass, and the switch needs planning. MM2H covers children for much longer, which is one reason families with teenagers look at it.
+**On an Employment Pass, your children are covered until they turn 21.** That takes most children through school, but not through university. A child who turns 21 mid-degree needs a pass of their own, usually a Student Pass, and the switch needs planning. MM2H covers children for much longer, which is one reason families with older children look at it.
 
 ## Which school, and which city, is yours?
 
 **Your employer pays the fees.** Then choose the school first and live near it. In Kuala Lumpur that usually means Mont Kiara for Garden International School, or Ampang Hilir for ISKL. Your commute is the employer's problem, and your children's isn't. Read [where foreigners live in KL](/insights/expat-living/kl-neighbourhoods-rent-for-expats/) for what rent costs near each school.
 
-**You're paying yourself, and your work isn't tied to Kuala Lumpur.** Look hard at Penang. A child in Year 7 costs RM71,400 a year at Uplands against RM118,170 at Garden International School. Over five years of secondary school, the difference is more than RM230,000. [KL vs Penang vs Johor Bahru](/insights/comparisons/kl-vs-penang-vs-johor-bahru-cost-of-living/) compares the rest of the budget.
+**You're paying yourself, and your work isn't tied to Kuala Lumpur.** Look hard at Penang. A child in Year 7 costs RM71,400 a year at Uplands against RM118,170 at Garden International School. Over five years of secondary school, the difference is more than RM230,000.
 
 **You want the IB Diploma.** ISKL, Nexus and Uplands offer it among these six. Nexus's final-year fee is about RM35,000 a year less than ISKL's.
 
 **You want an American curriculum.** ISKL in Kuala Lumpur or Dalat in Penang. Dalat's Grade 9 to 12 fee of RM59,000 is under the RM60,000 service-tax line. ISKL's is RM143,400 before tax.
 
-**You have teenagers and you're choosing a visa.** Check the age limit before you choose. An Employment Pass stops covering them at 18. MM2H keeps them as dependants until 34, and PVIP until 25.
+**You have teenagers and you're choosing a visa.** Check the age limit before you choose. An Employment Pass stops covering them at 21. MM2H keeps them as dependants until 34, and PVIP until 25.
 
 ((Fees are each school's published 2026/27 schedule, read 23 October 2026. Schools review fees every year. Service tax applies to annual fees above RM60,000 and to some one-off fees. Verify the current figures and your child's pass requirements with the school before you commit.))

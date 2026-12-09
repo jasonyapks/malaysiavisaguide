@@ -4,7 +4,7 @@ dek: "Malaysian healthcare is famously affordable, and for a healthy 45-year-old
 published: "2026-10-23"
 reviewed: "2026-12-09"
 readingMinutes: 8
-draft: false
+draft: true
 relatedGuides:
   - path: "/insights/expat-living/cost-of-living-kuala-lumpur-foreigner/"
     title: "cost of living in Kuala Lumpur for foreigners"
