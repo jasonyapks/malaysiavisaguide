@@ -46,11 +46,6 @@ export const seoOverrides: Record<string, { title?: string; description?: string
     description:
       "MM2H, PVIP and DE Rantau test your money in three different ways: one on income alone, one on income and capital together. How to tell which one fits you.",
   },
-  "/insights/comparisons/sdn-bhd-vs-labuan-vs-branch-office/": {
-    title: "Sdn Bhd vs Labuan vs branch office: which to set up?",
-    description:
-      "Sdn Bhd, Labuan company, branch or representative office: four structures that answer different questions. Pick by your customers and what you do in Malaysia.",
-  },
   "/insights/comparisons/which-visa-lets-you-run-a-business/": {
     title: "Which Malaysian visa lets you run a business?",
     description:
