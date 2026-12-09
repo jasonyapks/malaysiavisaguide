@@ -1,8 +1,8 @@
 ---
-title: "Malaysia visa fees 2026: what MM2H and PVIP actually cost, side by side"
+title: "Malaysia visa fees 2027: what MM2H and PVIP actually cost, side by side"
 dek: "Search 'Malaysia visa fee' and you get a tourist-visa price, a forum post about a RM1,000 fee, and an agent's number that is ten times higher. They're all correct, because they're pricing different things. Here's the government fee, the deposit and the agent's charge for each long-stay route, kept apart."
 published: "2026-11-30"
-reviewed: "2026-11-30"
+reviewed: "2026-12-09"
 readingMinutes: 7
 draft: true
 relatedGuides:
@@ -24,7 +24,7 @@ faq:
   - q: "Which route is cheapest in fees?"
     a: "It depends on how many people are on the application. MM2H charges its participation fee per application, so a family adds processing and pass fees but no further participation fee. PVIP charges per person. A single applicant and a family of five rank the routes differently, which is why the cost calculator takes the household size."
   - q: "What about DE Rantau and the Employment Pass?"
-    a: "Both are sponsor-gated rather than deposit-gated, and their charges are set by MDEC and by the Expatriate Services Division. MDEC revised the DE Rantau FAQ on 1 November 2026, so check mdec.my/derantau for current charges rather than relying on an older page."
+    a: "Both are sponsor-gated rather than deposit-gated, and their charges are set by MDEC and by the Expatriate Services Division. MDEC revises its DE Rantau FAQ often, so check mdec.my/derantau for the current version rather than relying on an older page."
 sources:
   - label: "MOTAC — Guide: Malaysia My Second Home, December 2025 (category table, per-category pages)"
     url: "https://www.motac.gov.my/wp-content/uploads/2025/12/Guide-Malaysia-My-Second-Home.pdf"
@@ -62,11 +62,12 @@ And the fixed deposit: {{mm2h-silver:fixedDeposit:money}} on MM2H Silver, {{mm2h
 | **Agency fee** | {{mm2h-silver:agencyFee.principal:money}} [^3] | {{mm2h-gold:agencyFee.principal:money}} | {{mm2h-platinum:agencyFee.principal:money}} | Commercial [^4] |
 | **Dependant processing fee** | {{mm2h-silver:processingFee.dependant:money}} | {{mm2h-gold:processingFee.dependant:money}} | {{mm2h-platinum:processingFee.dependant:money}} | None published |
 | **Pass fee per year, each dependant** | {{mm2h-silver:passFeePerYear.dependant:money}} | {{mm2h-gold:passFeePerYear.dependant:money}} | {{mm2h-platinum:passFeePerYear.dependant:money}} | {{pvip:passFeePerYear.dependant:money}} |
-| **Pass fee per year, main applicant** | In the agency fee | In the agency fee | In the agency fee | {{pvip:passFeePerYear.principal:money}} |
+| **Pass fee per year, main applicant** | In the agency fee [^5] | In the agency fee, first five years | In the agency fee, first five years | {{pvip:passFeePerYear.principal:money}} |
 | **Term** | {{mm2h-silver:tenureYears:years}} | {{mm2h-gold:tenureYears:years}} | {{mm2h-platinum:tenureYears:years}} | {{pvip:tenureYears:years}} |
 [^1]: The participation fee is per application, not per person, so dependants add processing and pass fees but no further participation fee.
 [^2]: PVIP's principal term is fixed at 20 years. A dependant may take the 20-year term at this fee or a 10-year term at half the price.
 [^3]: {{mm2h-silver:agencyFee.paymentTerms:text}} {{mm2h-silver:agencyFee.attributionBy:text}}, as at {{mm2h-silver:agencyFee.attributionAsAt:date}}. The government-fixed fee covers the main applicant's processing fee, first five years of pass and visa fee, and security bond.
+[^5]: The agency fee covers the main applicant's pass and visa fee for the first five years. Silver's term is five years, so it covers the whole pass. On Gold and Platinum, the pass is renewed every five years and the pass and visa fees are charged again at each renewal.
 [^4]: PVIP agent fees are commercial and not published here. Get written quotes from at least two authorised agencies, and check each one against [the register](/insights/how-to/check-pvip-mm2h-agent-is-authorised/).
 
 Read the table by who you are bringing.
@@ -85,7 +86,7 @@ On top of the table, every applicant pays a multiple-entry visa fee and a one-of
 
 **DE Rantau** and the **Employment Pass** are sponsor-gated, not deposit-gated: a foreign employer or client backs a DE Rantau pass, and a Malaysian employer backs an Employment Pass. Their charges are set by MDEC and by the Expatriate Services Division, not by the tables above. The Employment Pass has a salary floor, from {{employment-pass:salaryFloor:money}} a month at Category III upwards.
 
-MDEC revised the DE Rantau FAQ on 1 November 2026, so we are not quoting its income and fee figures on this page until we have confirmed the changes. Read them on [MDEC's DE Rantau page](https://mdec.my/derantau/local) before you budget.
+MDEC revises its DE Rantau FAQ often, and the income test now depends on whether your work is in tech. Read the current figures on [MDEC's DE Rantau page](https://mdec.my/derantau/local) before you budget.
 
 ## Which route do you actually compare?
 
