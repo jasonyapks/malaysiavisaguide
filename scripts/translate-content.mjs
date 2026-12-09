@@ -439,8 +439,18 @@ function reject(before, after, locale) {
   if (locale.startsWith("zh")) {
     // A short string can legitimately survive as-is ("MM2H", "PVIP", a name).
     // A sentence cannot.
+    // A proper name returned verbatim ("Garden International School") is kept on
+    // purpose: every word capitalised, no sentence punctuation. A sentence is not.
+    // A label like "Garden International School:" may come back with a full-width colon.
+    const bare = (s) => String(s).trim().replace(/[:：]$/, "").trim();
+    const isName = (s) =>
+      /^[\p{L}&'’.\- ]+$/u.test(bare(s)) &&
+      bare(s).split(/\s+/).every((w) => /^[A-Z&]/.test(w) || /^(of|the|and|de|du)$/.test(w));
     const untranslated = after.filter(
-      (s, i) => before[i].replace(/[^A-Za-z]/g, "").length >= 24 && !HAN.test(String(s)),
+      (s, i) =>
+        before[i].replace(/[^A-Za-z]/g, "").length >= 24 &&
+        !HAN.test(String(s)) &&
+        !(bare(s) === bare(before[i]) && isName(before[i])),
     );
     if (untranslated.length) {
       problems.push(`${untranslated.length} string(s) came back untranslated`);
