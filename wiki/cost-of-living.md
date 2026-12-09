@@ -8,8 +8,8 @@ AI-maintained. Every figure in the six cost-of-living articles traces to a file 
 |---|---|---|
 | 1 | `expat-living/cost-of-living-kuala-lumpur-foreigner` (hub) | Live 23 Oct 2026 (`6b28bd9`), en / zh-hans (locked) / zh-hant |
 | 2 | `expat-living/kl-neighbourhoods-rent-for-expats` | Live 5 Nov 2026, en / zh-hans (locked) / zh-hant. Wolo Mont Kiara paragraph added at Jason's request (source: mypvip.com listing; "over half sold" is Jason's word, Nov 2026). Restore its `relatedGuides` link to the schools article when that publishes. |
-| 3 | `expat-living/healthcare-insurance-costs-kl-expats` | Draft |
-| 4 | `expat-living/international-school-fees-kl` | Draft |
+| 3 | `expat-living/healthcare-insurance-costs-kl-expats` | Publish-ready on branch `content/publish-health-schools` (9 Dec 2026), awaiting Jason's preview approval |
+| 4 | `expat-living/international-school-fees-kl` | Publish-ready on branch `content/publish-health-schools` (9 Dec 2026), awaiting Jason's preview approval |
 | 5 | `expat-living/kl-daily-costs-cars-groceries-alcohol` | Draft |
 | 6 | `comparisons/kl-vs-penang-vs-johor-bahru-cost-of-living` | Draft |
 
@@ -26,6 +26,7 @@ AI-maintained. Every figure in the six cost-of-living articles traces to a file 
 | MM2H study permission and insurance | `2026-10-23-motac-mm2h-application-guidelines-booklet-2026-05.pdf` | Item 6, Permission to Study (14 working days); renewal needs health insurance only if under 60. |
 | Child age limits | `2026-10-23-school-pass-notes.txt` | Per-programme dependant ages, from `src/lib/data/programmes.ts`. |
 | Healthcare and insurance | `2026-10-23-healthcare-insurance-notes.txt` | Hospital package prices, GP fee order, BNM repricing measures, MediAsas. |
+| MediAsas eligibility | `2026-12-09-bnm-mediasas-pilot-faq-v1.pdf` | BNM FAQ v1 (pilot), 29 Jul 2026: pilot citizens-only; PRs and resident foreigners at national launch. |
 | Fuel and transport | `2026-10-23-fuel-transport.txt` | RON95 RM1.99 (BUDI95) vs RM4.32 unsubsidised, 22–28 Oct 2026; My50 vs Rapid Bulanan. |
 | Grocery prices | `2026-10-23-pricecatcher-october-2026-medians.txt` | KPDN PriceCatcher medians for KL, Penang and Johor. |
 
@@ -35,5 +36,6 @@ AI-maintained. Every figure in the six cost-of-living articles traces to a file 
 - **The GP fee range of RM10–80** rests on a Malay Mail headline. The gazette PDF (P.U.(A) 150/2026) returns 403.
 - **Alcohol excise** (beer RM192.50/L of pure alcohol) comes from a news report, not the gazetted order.
 - **Penang and Johor foreign-buyer property floors** conflict across sources, so the articles don't state them.
-- **Whether non-citizens can enrol in MediAsas** isn't stated by any source.
+- ~~Whether non-citizens can enrol in MediAsas~~ **Resolved 9 Dec 2026:** BNM's pilot FAQ (v1, 29 Jul 2026) says the pilot is citizens-only and the national launch opens it to PRs and foreigners residing in Malaysia — `raw/cost-of-living/2026-12-09-bnm-mediasas-pilot-faq-v1.pdf`. Launch terms (price, age, what counts as residing) still unpublished.
+- **BNM interim premium measures end 31 Dec 2026**; no extension announced as at 9 Dec 2026 (CodeBlue, 26 Nov 2026). Re-check at the January refresh.
 - **Whether an Employment Pass Category III holder can bring dependants:** `programmes.ts` says "Spouse (salary above RM5,000 required)". The hub article tells readers to check their category.

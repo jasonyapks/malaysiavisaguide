@@ -2,9 +2,9 @@
 title: "Healthcare and health insurance costs in Kuala Lumpur for foreigners (2026)"
 dek: "Malaysian healthcare is famously affordable, and for a healthy 45-year-old it is. Past 60 the arithmetic changes: insurance gets dearer and harder to buy, private bills carry a tax Malaysians don't pay, and public hospitals charge foreigners full cost. What it actually costs, and how to decide whether to insure."
 published: "2026-10-23"
-reviewed: "2026-10-23"
+reviewed: "2026-12-09"
 readingMinutes: 8
-draft: true
+draft: false
 relatedGuides:
   - path: "/insights/expat-living/cost-of-living-kuala-lumpur-foreigner/"
     title: "cost of living in Kuala Lumpur for foreigners"
@@ -22,7 +22,7 @@ faq:
   - q: "How much is a health screening in a private hospital in Kuala Lumpur?"
     a: "As published in October 2026: Pantai Hospital Kuala Lumpur sells a doctor-led screening package from RM329 and a specialist-led package for RM680, and Gleneagles Hospital Kuala Lumpur lists heart screening at RM1,975 for men and RM2,189 for women. A foreigner pays 6% service tax on top of each."
   - q: "Can a foreigner buy MediAsas, Malaysia's new basic health insurance plan?"
-    a: "It isn't clear yet. Bank Negara Malaysia says MediAsas will be rolled out to the public in January 2027, but the published descriptions so far describe it for Malaysians and none we found says whether non-citizens can enrol. Check the final product terms when they're released."
+    a: "Not yet, but Bank Negara Malaysia says you will be able to. During the pilot, MediAsas is only available to Malaysian citizens with a MyKad. Bank Negara's FAQ says it will be opened to permanent residents and to foreigners residing in Malaysia at the national launch, which it has said is January 2027. Check the launch terms for price, age limits and what counts as residing before you rely on it."
 sources:
   - label: "Ministry of Health Malaysia — Caj Bagi Warga Asing (outpatient and ward charges for foreigners; page last updated 23 September 2025)"
     url: "https://www.moh.gov.my/en/core/health-information/service-rates/caj-bagi-warga-asing"
@@ -39,6 +39,9 @@ sources:
   - label: "Bank Negara Malaysia — Budget 2027 statement, 9 October 2026 (MediAsas rollout January 2027)"
     url: "https://www.bnm.gov.my/-/belanjawan2027"
     verified: "2026-10-23"
+  - label: "Bank Negara Malaysia — MediAsas FAQs, Version 1: Pilot Programme, 29 July 2026 (pilot open to citizens with MyKad only; opened to permanent residents and foreigners residing in Malaysia at the national launch)"
+    url: "https://www.bnm.gov.my/documents/20124/22555060/MediAsas_Pilot_FAQs_Customers.pdf"
+    verified: "2026-12-09"
   - label: "MOTAC — MM2H Application Guidelines Booklet (May 2026), item 1, renewal documents: health insurance if below 60 years old"
     url: "https://www.motac.gov.my/wp-content/uploads/2026/05/Mm2h-Application-Guidelines-Booklet.pdf"
     verified: "2026-10-23"
@@ -103,9 +106,9 @@ So if you're under 60 on any of these, insurance isn't a choice. The decision on
 
 Medical insurance premiums in Malaysia rose sharply in 2024, enough for Bank Negara Malaysia to step in. Its interim measures, which run until the end of 2026, make insurers spread increases caused by medical inflation over at least three years. By the central bank's own account, the increase for more than 90% of repriced policies was below 10%. Policyholders aged 60 and over on a minimum plan got a one-year pause.
 
-Read that carefully, because two things in it matter to an older foreigner. **The measures cover increases from medical inflation, not increases because you've moved into an older age band.** Age-band increases were excluded. And **the measures end in 2026.** Nobody has said what replaces them.
+Read that carefully, because two things in it matter to an older foreigner. **The measures cover increases from medical inflation, not increases because you've moved into an older age band.** Age-band increases were excluded. And **the measures end on 31 December 2026.** As at 9 December 2026, Bank Negara had announced no extension. Its answer is a new basic plan, MediAsas.
 
-A new basic plan, MediAsas, is due in January 2027. Everything published about it so far describes it for Malaysians, and we found nothing saying whether a non-citizen can buy it. Don't build a retirement plan around it until the terms are out.
+MediAsas is due for its national launch in January 2027. The pilot is open only to Malaysian citizens, but Bank Negara's FAQ says the plan will be opened to permanent residents and to foreigners residing in Malaysia at the national launch. That could matter a great deal to an older foreigner priced out of a full medical card. The launch terms aren't out yet, so don't build a retirement plan around it until you've read them: the price, the age limit, and what Bank Negara counts as residing.
 
 ## Which choice is yours?
 

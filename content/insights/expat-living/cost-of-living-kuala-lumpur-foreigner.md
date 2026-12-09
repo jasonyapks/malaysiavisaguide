@@ -110,7 +110,7 @@ You're in your sixties. You've sold up or let out your house at home, and you wa
 | **Before health cover** | **about 7,500–8,500** |
 [^2]: Rent is the middle half of 35 two-bedroom asking rents in Mont Kiara on 23 October 2026 (median RM3,000). Asking rents, not agreed rents.
 
-Whether this budget works depends on a line that isn't in the table, which is health. Past 60, insurance gets expensive and harder to buy, and every private bill carries the 6% service tax that foreigners pay.
+Whether this budget works depends on a line that isn't in the table, which is health. Past 60, insurance gets expensive and harder to buy, and every private bill carries the 6% service tax that foreigners pay. [Healthcare and insurance costs in KL](/insights/expat-living/healthcare-insurance-costs-kl-expats/) sets out the real choice.
 
 Mont Kiara may also be more than you need. Next door in Sri Hartamas, two-bedrooms list at RM3,000 to RM3,800, and further out, in areas such as Cheras, they list at around RM2,100. [Where foreigners live in Kuala Lumpur](/insights/expat-living/kl-neighbourhoods-rent-for-expats/) compares nine areas.
 
@@ -129,7 +129,7 @@ You're relocating for a job or a business, and your children are seven and ten.
 | **Before health cover and school extras** | **about 26,000–29,000** |
 [^3]: Garden International School's 2026/27 tuition is RM97,830 a year for Year 3 and RM102,300 for Year 6, both above the RM60,000 service-tax threshold. Uniforms, buses, meals, trips and devices are extra. Rent is the middle half of 65 three-bedroom asking rents in Mont Kiara on 23 October 2026 (median RM4,300).
 
-Look at the school line. **It's bigger than everything else in the table put together.** Most families research rent first, yet here rent hardly registers next to the fees. Choosing a different school can move this budget by RM10,000 a month either way. Uplands in Penang charges RM46,400 a year for Years 3 and 4. For a child of the same age, ISKL in Kuala Lumpur charges RM115,600, plus a one-off registration fee of RM59,000.
+Look at the school line. **It's bigger than everything else in the table put together.** Most families research rent first, yet here rent hardly registers next to the fees. Choosing a different school can move this budget by RM10,000 a month either way. Uplands in Penang charges RM46,400 a year for Years 3 and 4. For a child of the same age, ISKL in Kuala Lumpur charges RM115,600, plus a one-off registration fee of RM59,000. [International school fees in KL](/insights/expat-living/international-school-fees-kl/) compares them and explains which pass your children need to enrol.
 
 **The visa that fits:** if a company is hiring you, an Employment Pass. The lowest category starts at {{employment-pass:salaryFloor:money}} a month, but before you count on it for a family, check that your category lets you bring dependants. If you're coming on your own money, look at MM2H Gold or PVIP. Both allow longer terms and let you bring the family, and PVIP also lets you work. Before you choose, read [which Malaysian visa lets you run a business?](/insights/comparisons/which-visa-lets-you-run-a-business/)
 

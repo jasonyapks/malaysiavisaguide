@@ -10,6 +10,8 @@ relatedGuides:
     title: "cost of living in Kuala Lumpur for foreigners"
   - path: "/visas/mm2h/"
     title: "the MM2H guide"
+  - path: "/insights/expat-living/international-school-fees-kl/"
+    title: "international school fees in KL and Penang"
 faq:
   - q: "How much is rent for a condo in Mont Kiara?"
     a: "In a sample of PropertyGuru listings read on 23 October 2026, the middle half of asking rents in Mont Kiara was RM1,750 to RM2,000 for one bedroom, RM2,800 to RM3,200 for two, and RM3,500 to RM5,800 for three. The medians were RM1,899, RM3,000 and RM4,300. These are asking rents, and agreed rents are often lower."

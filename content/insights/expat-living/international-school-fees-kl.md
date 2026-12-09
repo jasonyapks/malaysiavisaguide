@@ -2,9 +2,9 @@
 title: "Best International Schools in KL & Penang for Expat Kids (Fees & Pass Eligibility)"
 dek: "For a family moving to Malaysia, school fees decide the budget, and your child's pass decides whether they can enrol at all. The 2026/27 fees of six established international schools in Kuala Lumpur and Penang, the 6% tax foreign families pay on most of them, and what each visa lets your children do."
 published: "2026-10-23"
-reviewed: "2026-10-23"
+reviewed: "2026-12-09"
 readingMinutes: 9
-draft: true
+draft: false
 relatedGuides:
   - path: "/insights/expat-living/cost-of-living-kuala-lumpur-foreigner/"
     title: "cost of living in Kuala Lumpur for foreigners"
