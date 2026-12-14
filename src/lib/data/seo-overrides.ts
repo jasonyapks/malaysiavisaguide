@@ -72,9 +72,9 @@ export const seoOverrides: Record<string, { title?: string; description?: string
       "2026/27 fees at six established international schools in Kuala Lumpur and Penang, the 6% tax foreign families pay, and what each visa lets your children do.",
   },
   "/insights/expat-living/is-foreign-income-taxed-in-malaysia/": {
-    title: "Is foreign income taxed in Malaysia? The 182-day test",
+    title: "Is foreign-sourced income taxed in Malaysia? 182-day test, 2036 exemption",
     description:
-      "Foreign income is close to untaxed for individuals in Malaysia, but not for companies. The line is a day count, not a visa, and the exemption runs to 2036.",
+      "Foreign-sourced income brought into Malaysia is not taxed for individuals, and the exemption runs to 2036. Malaysian pay is: 30% flat if you are a non-resident. The line is a day count, not a visa.",
   },
   "/insights/expat-living/kl-daily-costs-cars-groceries-alcohol/": {
     title: "Groceries, cars and alcohol in Kuala Lumpur: 2026 prices",

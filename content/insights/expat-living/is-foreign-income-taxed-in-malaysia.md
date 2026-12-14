@@ -1,8 +1,8 @@
 ---
-title: "Is Foreign Income Taxed in Malaysia? The Territorial Rule and the 182-Day Test"
+title: "Is Foreign-Sourced Income Taxed in Malaysia? The 182-Day Test, the 2036 Exemption and the 30% Non-Resident Rate"
 dek: "Malaysia is sold as a territorial-tax country where offshore money goes untouched. That is close to true for individuals and no longer true for companies. The line between them is a day count rather than a visa — and the exemption everyone is relying on now runs to 2036."
 published: "2026-08-02"
-reviewed: "2026-08-02"
+reviewed: "2026-12-14"
 readingMinutes: 6
 draft: false
 relatedGuides:
@@ -24,6 +24,12 @@ faq:
   - q: "What happens after 31 December 2036?"
     a: "Nobody knows. The exemption has been granted once and extended once, and it could be extended again, allowed to lapse, or replaced. Nothing is guaranteed beyond the current order, so a plan that only works while the exemption exists is a plan with a dated edge."
 sources:
+  - label: "LHDN (Inland Revenue Board) — Tax Treatment: Residents & Non-Residents, YA 2025 (non-resident individuals: flat 30%, no personal reliefs)"
+    url: "https://www.hasil.gov.my/wp-content/uploads/T2025_tax-treatment-residents-non-residents.pdf"
+    verified: "2026-12-14"
+  - label: "LHDN — Public Ruling 2/2026, Tax treatment of foreign nationals exercising employment in Malaysia"
+    url: "https://www.hasil.gov.my/wp-content/uploads/pr-2-2026-tax-treatment-of-foreign-nationals-exercising-employment-in-malaysia.pdf"
+    verified: "2026-12-14"
   - label: "Income Tax Act 1967 — ss. 3, 7, 15C, 132 and 133, and Schedule 6 Paragraph 28 (Attorney General's Chambers)"
     url: "https://lom.agc.gov.my/act-detail.php?act=53"
     verified: "2026-08-02"
@@ -37,6 +43,8 @@ sources:
     url: "https://www.pwc.com/my/en/publications/mtb/income-exempt-from-tax.html"
     verified: "2026-08-02"
 ---
+
+**The short answer:** foreign-sourced income that you bring into Malaysia is not taxed for an individual today, whether you are a non-resident or a resident. The exemption order runs to 31 December 2036. What is taxed is income you earn in Malaysia, and a non-resident pays a flat 30% on it with no personal reliefs. Which side of that line you fall on is a day count, not your visa.
 
 If you are moving to Malaysia or running a business from here, you have probably been told that Malaysia runs a territorial tax system. In theory it sounds like a dream: you pay tax on what you earn inside Malaysia, and everything you earn from the rest of the world is yours to keep.
 
@@ -86,6 +94,10 @@ The exemption is not automatic silence. You still declare the foreign-sourced in
 This is where the territorial idea gets stretched, and where most of the frightening commentary comes from. Section 15C treats certain foreign transactions as though they had happened here. If shares in a controlled company incorporated outside Malaysia are disposed of — a Singapore holding company, say — and Malaysian real property plus shares in Malaysian property companies make up **75% or more** of its total tangible assets, the gain is deemed derived from Malaysia. The sale happened abroad, between foreign entities, and Malaysia taxes it anyway, because the value underneath it is Malaysian land.
 
 The caveat the headlines skip: Section 15C sits inside the capital gains tax regime that took effect on 1 January 2024, and that regime reaches **companies, limited liability partnerships, trust bodies and co-operative societies — not individuals**. Hold those shares personally and it does not reach you. It starts to matter the moment you hold Malaysian property through a foreign corporate or trust structure, which plenty of people do without ever thinking of themselves as a company.
+
+## What about income you earn in Malaysia?
+
+The exemption above is only for money earned abroad. Pay for work done in Malaysia is taxed here, and your residency decides the rate. LHDN says a non-resident individual is taxed at a flat 30% and cannot claim personal reliefs. A resident is taxed on the progressive scale in Schedule 1 of the Act. So on a Malaysian salary the day count can move your rate from 30% to the scale. LHDN also treats employment in Malaysia of up to 60 days as exempt in some cases, and counts the days of the employment, not the days you were physically present. Check LHDN's guidance for foreign nationals exercising employment in Malaysia before you rely on it.
 
 ## What if I am taxed twice?
 
