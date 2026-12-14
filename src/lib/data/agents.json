@@ -1,5 +1,6 @@
 {
  "checked": "2026-10-12",
+ "pvipChecked": "2026-12-14",
  "companies": [
   {
    "name": "1 ACHIEVERSE (MM2H) SDN BHD",
@@ -3683,7 +3684,7 @@
     "state": "Selangor",
     "phone": "012-3951688",
     "email": [
-     "ikkilatjalur@gmail.com"
+     "pvip.kilatjalur@gmail.com"
     ]
    },
    "id": "kilatjalur",
@@ -5087,6 +5088,7 @@
      "id": "nsvisionmarketing",
      "name": "N.S VISION MARKETING SDN. BHD.",
      "shared": [
+      "phone number",
       "office address"
      ]
     }
@@ -5098,7 +5100,7 @@
    "pvip": {
     "address": "10-2, JALAN USJ 21/3, SIME UEP SUBANG JAYA, 47630 PETALING JAYA, SELANGOR.",
     "state": "Selangor",
-    "phone": "012-2081121",
+    "phone": "019-3698313",
     "email": [
      "nsvision_siti81@yahoo.com"
     ]
@@ -5109,6 +5111,7 @@
      "id": "nsvisionmm2h",
      "name": "N.S VISION (MM2H) SDN BHD",
      "shared": [
+      "phone number",
       "office address"
      ]
     }
@@ -5941,6 +5944,19 @@
    "id": "secondhomeplanmm2h"
   },
   {
+   "name": "SEMARAK BAHAGIA SDN. BHD.",
+   "mm2h": [],
+   "pvip": {
+    "address": "A-1-13, DE CENTRUM MALL TAMAN UNIPARK SURIA, SIERRA PUTRI, 43000 KAJANG, SELANGOR.",
+    "state": "Selangor",
+    "phone": "03-89275583 / 012-6410220",
+    "email": [
+     "semarakbahagia@gmail.com"
+    ]
+   },
+   "id": "semarakbahagia"
+  },
+  {
    "name": "SENWELL CONSULTANCY (MM2H) SDN BHD",
    "mm2h": [
     {
@@ -6287,7 +6303,38 @@
     }
    ],
    "pvip": null,
-   "id": "starcityglobalmm2h"
+   "id": "starcityglobalmm2h",
+   "related": [
+    {
+     "id": "starcityglobal",
+     "name": "STARCITY GLOBAL SDN. BHD.",
+     "shared": [
+      "office address"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "STARCITY GLOBAL SDN. BHD.",
+   "mm2h": [],
+   "pvip": {
+    "address": "NO.26-1 JALAN METRO PERDANA BARAT 3, TAMAN USAHAWAN KEPONG, 52100 KUALA LUMPUR.",
+    "state": "Kuala Lumpur",
+    "phone": "012-2988880",
+    "email": [
+     "department26@gmail.com"
+    ]
+   },
+   "id": "starcityglobal",
+   "related": [
+    {
+     "id": "starcityglobalmm2h",
+     "name": "STARCITY GLOBAL (MM2H) SDN. BHD.",
+     "shared": [
+      "office address"
+     ]
+    }
+   ]
   },
   {
    "name": "STARLIGHT GLOBAL (MM2H) SDN. BHD.",

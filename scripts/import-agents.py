@@ -3,6 +3,7 @@
 Turn the official agent registers into src/lib/data/agents.json.
 
     python3 scripts/import-agents.py 2026-10-01
+    python3 scripts/import-agents.py 2026-10-12 2026-12-14   # PVIP snapshot from a later date
 
 Reads the snapshots saved under raw/agents/<date>-*. It does not fetch anything:
 snapshot first (see wiki/agents.md), import second, so every entry on the site
@@ -35,10 +36,13 @@ from pathlib import Path
 import fitz  # PyMuPDF
 
 ROOT = Path(__file__).resolve().parent.parent
-date = sys.argv[1] if len(sys.argv) > 1 else sys.exit("usage: import-agents.py <YYYY-MM-DD>")
+date = sys.argv[1] if len(sys.argv) > 1 else sys.exit("usage: import-agents.py <YYYY-MM-DD> [<PVIP YYYY-MM-DD>]")
+# Immigration and MOTAC reissue on their own schedules, so the PVIP snapshot
+# may carry a later date than the two MM2H ones.
+pvip_date = sys.argv[2] if len(sys.argv) > 2 else date
 MOTAC = ROOT / f"raw/agents/{date}-motac-mm2h-companies.json"
 MM2HGOV = ROOT / f"raw/agents/{date}-mm2hgov-agencies.html"
-IMI = ROOT / f"raw/agents/{date}-imi-pvip-agencies.pdf"
+IMI = ROOT / f"raw/agents/{pvip_date}-imi-pvip-agencies.pdf"
 OUT = ROOT / "src/lib/data/agents.json"
 
 # Display names for the Malay/register spellings of each state.
@@ -186,6 +190,13 @@ def imi():
                     continue  # header and spacer rows
                 _, name, address, phone, email = [(c or "").strip() for c in row]
                 address = re.sub(r"\s*\n\s*", " ", address)
+                # The 4 Dec 2026 reissue's text layer drops an underscore onto
+                # its own line ("nsvision siti81@yahoo.com\n_"); the page itself
+                # prints nsvision_siti81@yahoo.com. Put it back in the gap.
+                lines = [e.strip() for e in email.split("\n") if e.strip()]
+                if "_" in lines and sum(" " in e for e in lines) == 1:
+                    lines = [e.replace(" ", "_") for e in lines if e != "_"]
+                email = "\n".join(lines)
                 out.append({
                     "no": int(no),
                     "name": re.sub(r"\s*\n\s*", " ", name),
@@ -284,7 +295,7 @@ def main():
                     {"id": companies[y]["id"], "name": companies[y]["name"], "shared": basis})
 
     rows = sorted(companies.values(), key=lambda c: c["name"].upper())
-    OUT.write_text(json.dumps({"checked": date, "companies": rows}, indent=1, ensure_ascii=False) + "\n")
+    OUT.write_text(json.dumps({"checked": date, "pvipChecked": pvip_date, "companies": rows}, indent=1, ensure_ascii=False) + "\n")
 
     # --- report -------------------------------------------------------------
     on_mot = sum(1 for l in licences.values() if l["motac"])

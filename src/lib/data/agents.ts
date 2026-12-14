@@ -75,7 +75,7 @@ export const registers: Record<
     publisher: "Immigration Department of Malaysia",
     source:
       "https://imigresen-online.imi.gov.my/eservices/doc/AUTHORISED_MALAYSIA_PREMIUM_VISA_PROGRAMME_AGENCIES.pdf",
-    lastVerified: data.checked,
+    lastVerified: data.pvipChecked,
   },
 };
 

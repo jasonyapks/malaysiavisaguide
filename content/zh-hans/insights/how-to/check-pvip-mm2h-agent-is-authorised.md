@@ -19,7 +19,7 @@ faq:
   - q: "不通过代理，我可以申请PVIP或MM2H 第二家园计划吗？"
     a: "按照目前的官方指引，不可以。马来西亚移民局要求PVIP申请必须通过其授权的代理机构提交；旅游、艺术及文化部（MOTAC）2025年12月的指南则表示，MM2H 第二家园计划申请应通过获该部门颁发牌照的旅游经营业者提交。因此，问题从来不在于要不要使用代理，而在于眼前这一家是否在名册之上。"
   - q: "PVIP代理的官方名单在哪里？"
-    a: "马来西亚移民局在其电子服务网站上以PDF形式发布“Authorised Malaysia Premium Visa Programme (PVIP) Application Agencies”。本站保存了一份可搜索的副本，依据的是日期为2026年10月5日的PDF，并于2026年10月12日截取存档。无论使用哪一份副本，包括本站这份，在采信之前都请先核对PDF的日期：2026年8月版列有74家代理机构，而10月重新发布的版本列有50家。"
+    a: "马来西亚移民局在其电子服务网站上以PDF形式发布“Authorised Malaysia Premium Visa Programme (PVIP) Application Agencies”。本站保存了一份可搜索的副本，依据的是日期为2026年12月4日的PDF，并于2026年12月14日截取存档。无论使用哪一份副本，包括本站这份，在采信之前都请先核对PDF的日期：2026年8月版列有74家代理机构，10月重新发布的版本列有50家，12月重新发布的版本列有52家。"
   - q: "MM2H 第二家园计划代理的官方名单在哪里？"
     a: "旅游、艺术及文化部（MOTAC）在motac.gov.my上发布“Licensed MM2H Company”名册，mm2h.gov.my上另有第二份名单。在我们2026年10月12日的比对中，两者不一致之处，以motac.gov.my的内容较新。请核对注册公司名称和牌照号码，并确认牌照仍在有效期内。"
   - q: "MM2H 第二家园计划的代理费应该收多少？"
@@ -29,9 +29,9 @@ faq:
   - q: "代理能保证获批吗？"
     a: "不能。PVIP 申请由评估委员会审议，由移民局总监（Director General of Immigration）批准；MM2H 申请则由 MOTAC 决定。凡是承诺结果的代理，承诺的都是自己无法掌控的事。"
 sources:
-  - label: "Authorised Malaysia Premium Visa Programme (PVIP) Application Agencies, PDF dated 5 October 2026 — Immigration Department of Malaysia"
+  - label: "Authorised Malaysia Premium Visa Programme (PVIP) Application Agencies, PDF dated 4 December 2026 — Immigration Department of Malaysia"
     url: "https://imigresen-online.imi.gov.my/eservices/doc/AUTHORISED_MALAYSIA_PREMIUM_VISA_PROGRAMME_AGENCIES.pdf"
-    verified: "2026-10-12"
+    verified: "2026-12-14"
   - label: "Licensed MM2H Company register — MOTAC"
     url: "https://www.motac.gov.my/en/kategori-semakan-new/licensed-mm2h-company/"
     verified: "2026-10-12"
@@ -66,7 +66,7 @@ translationModel: "claude-sonnet-5-5"
 ## 核实 PVIP 代理
 
 1. **在移民局的名单上查找该公司。**马来西亚移民局在其 eServices 网站上以 PDF 形式公布获授权的 PVIP 代理机构名单。可搜索的副本见[获授权 PVIP 代理名单](/agents/pvip/)。不在名单上的公司不能递交您的申请。
-2. **要看 PDF 上的日期，不能只看公司名称。**名单会变动。2026年8月版载有 74 家代理机构，2026年10月5日重新发布的版本载有 50 家。旧截图或代理转发给您的名单，都不能作为凭据。本站的副本最后核对于2026年10月12日，因此请在付款当日自行打开官方 PDF。
+2. **要看 PDF 上的日期，不能只看公司名称。**名单会变动。2026年8月版载有 74 家代理机构，2026年10月5日重新发布的版本载有 50 家，2026年12月4日重新发布的版本载有 52 家。旧截图或代理转发给您的名单，都不能作为凭据。本站的 PVIP 名单副本最后核对于2026年12月14日，因此请在付款当日自行打开官方 PDF。
 3. **索取批准函。**移民局的 PVIP 常见问题解答称，每家代理机构均持有一份有效期为三年的书面批准函。请核对批准函仍在有效期内，并且载明的是您即将付款的那家公司。
 4. **通过 SSM 查询该公司。**移民局的标准规定，获委任的代理机构必须是 Sdn. Bhd. 公司，实收资本至少 RM1,000,000，马来西亚人持股至少 51%。SSM 的公司资料会列出这三项信息。
 5. **请确认合同上的名称与批准函上的名称一致。**批准不得出租，也不得转交给中间人。介绍人并不等同于代理机构。

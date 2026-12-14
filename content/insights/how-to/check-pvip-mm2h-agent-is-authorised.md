@@ -18,7 +18,7 @@ faq:
   - q: "Can I apply for PVIP or MM2H without an agent?"
     a: "On the current official guidance, no. Immigration requires PVIP applications to come through an agency it has authorised, and MOTAC's December 2025 guide says an MM2H application should be submitted through a tour-operating business licensed by the ministry. So the question is never whether to use an agent, only whether the one in front of you is on the register."
   - q: "Where is the official list of PVIP agents?"
-    a: "The Immigration Department publishes 'Authorised Malaysia Premium Visa Programme (PVIP) Application Agencies' as a PDF on its eServices site. This site keeps a searchable copy, taken from the PDF dated 5 October 2026 and snapshotted on 12 October 2026. Check the PDF date before you rely on any copy, including ours: the August 2026 edition listed 74 agencies and the October reissue lists 50."
+    a: "The Immigration Department publishes 'Authorised Malaysia Premium Visa Programme (PVIP) Application Agencies' as a PDF on its eServices site. This site keeps a searchable copy, taken from the PDF dated 4 December 2026 and snapshotted on 14 December 2026. Check the PDF date before you rely on any copy, including ours: the August 2026 edition listed 74 agencies, the October reissue 50, and the December reissue lists 52."
   - q: "Where is the official list of MM2H agents?"
     a: "MOTAC publishes the 'Licensed MM2H Company' register on motac.gov.my, and a second list sits on mm2h.gov.my. Where the two disagree, motac.gov.my was the more current in our 12 October 2026 comparison. Match the registered company name and the licence number, and check the licence is in date."
   - q: "How much should an MM2H agent charge?"
@@ -28,9 +28,9 @@ faq:
   - q: "Can an agent guarantee approval?"
     a: "No. A PVIP application goes to an evaluation committee and the Director General of Immigration approves it; an MM2H application is decided by MOTAC. An agent who promises the outcome is promising something they do not control."
 sources:
-  - label: "Authorised Malaysia Premium Visa Programme (PVIP) Application Agencies, PDF dated 5 October 2026 — Immigration Department of Malaysia"
+  - label: "Authorised Malaysia Premium Visa Programme (PVIP) Application Agencies, PDF dated 4 December 2026 — Immigration Department of Malaysia"
     url: "https://imigresen-online.imi.gov.my/eservices/doc/AUTHORISED_MALAYSIA_PREMIUM_VISA_PROGRAMME_AGENCIES.pdf"
-    verified: "2026-10-12"
+    verified: "2026-12-14"
   - label: "Licensed MM2H Company register — MOTAC"
     url: "https://www.motac.gov.my/en/kategori-semakan-new/licensed-mm2h-company/"
     verified: "2026-10-12"
@@ -62,7 +62,7 @@ Which means the agent decides whether your file is even accepted. It's worth fiv
 ## Checking a PVIP agent
 
 1. **Find the company on Immigration's list.** The Immigration Department publishes the authorised PVIP agencies as a PDF on its eServices site. A searchable copy sits on [the authorised PVIP agent list](/agents/pvip/). A company that is not on it cannot lodge your application.
-2. **Check the date on the PDF, not just the name.** The list moves. The edition dated August 2026 carried 74 agencies; the reissue dated 5 October 2026 carries 50. An old screenshot, or a list an agent forwards you, is not proof. Our copy was last checked on 12 October 2026, so open the official PDF yourself on the day you pay.
+2. **Check the date on the PDF, not just the name.** The list moves. The edition dated August 2026 carried 74 agencies, the reissue dated 5 October 2026 carried 50, and the reissue dated 4 December 2026 carries 52. An old screenshot, or a list an agent forwards you, is not proof. Our copy of the PVIP list was last checked on 14 December 2026, so open the official PDF yourself on the day you pay.
 3. **Ask for the approval letter.** Immigration's PVIP FAQ says each agency holds a written approval valid for three years. Check it is in date and names the company you are about to pay.
 4. **Look the company up with SSM.** Immigration's criteria say an appointed agency must be a Sdn. Bhd. with at least RM1,000,000 paid-up capital and at least 51% Malaysian ownership. The SSM company profile shows all three.
 5. **Make sure the name on the contract is the name on the approval.** An approval can't be rented out or handed to a middleman. A referrer is not the agency.

@@ -8,12 +8,13 @@ AI-maintained. Every figure below cites a file in `raw/agents/`. Pages: `/agents
 |---|---|---|---|---|
 | MM2H (primary) | [Licensed MM2H Company](https://www.motac.gov.my/en/kategori-semakan-new/licensed-mm2h-company/) on motac.gov.my | MOTAC | `raw/agents/2026-10-12-motac-mm2h-companies.json` | 253 licences |
 | MM2H (cross-check) | [Licensed MM2H Companies](https://www.mm2h.gov.my/agencies) on mm2h.gov.my | MOTAC | `raw/agents/2026-10-12-mm2hgov-agencies.html` | 248 licences, with emails |
-| PVIP | [Authorised PVIP Application Agencies (PDF)](https://imigresen-online.imi.gov.my/eservices/doc/AUTHORISED_MALAYSIA_PREMIUM_VISA_PROGRAMME_AGENCIES.pdf) | Immigration Department | `raw/agents/2026-10-12-imi-pvip-agencies.pdf` (PDF dated 5 Oct 2026) | 50 agencies |
+| PVIP | [Authorised PVIP Application Agencies (PDF)](https://imigresen-online.imi.gov.my/eservices/doc/AUTHORISED_MALAYSIA_PREMIUM_VISA_PROGRAMME_AGENCIES.pdf) | Immigration Department | `raw/agents/2026-12-14-imi-pvip-agencies.pdf` (PDF dated 4 Dec 2026) | 52 agencies |
 | S-MM2H | Not included yet | Sarawak Tourism | | |
 
 - **motac.gov.my:** the register page loads its list through `wp-admin/admin-ajax.php` (`action=motac_semakan_filter`, `kategori=syarikat-mm2h-berlesen`). The snapshot is that JSON response, with all records in one page.
 - **mm2h.gov.my:** a static HTML table. Emails are Cloudflare-obfuscated (`data-cfemail`, XOR with the first byte), and the import decodes them. Some licence numbers carry a `KPK/LN:` prefix or leading zeros (`MM2H0050`). Its footer says "Last Update: 10/02/2026", but the table holds dates up to July 2026.
-- **PVIP:** the PDF as downloaded. Its table is parsed with PyMuPDF `find_tables()`. The 5 Oct 2026 reissue numbers rows `1.` where the August one printed `1`; the import accepts both and now fails if it parses no rows.
+- **PVIP:** the PDF as downloaded. Its table is parsed with PyMuPDF `find_tables()`. The 5 Oct 2026 reissue numbers rows `1.` where the August one printed `1`; the import accepts both and now fails if it parses no rows. In the 4 Dec 2026 reissue the text layer splits the underscore out of `nsvision_siti81@yahoo.com` onto its own line; the import puts it back (the page prints the underscore).
+- **Dates:** Immigration and MOTAC reissue separately, so the PVIP snapshot can carry a later date than the MM2H ones. `agents.json` records both (`checked` for MM2H, `pvipChecked` for PVIP), and each directory page shows its own date.
 - Earlier snapshots (`2026-10-01-*`) stay in `raw/agents/` as the record of the previous lists.
 
 ## Cross-check of the two MOTAC lists (2026-10-01)
@@ -40,7 +41,8 @@ The import derives these (same non-free email domain, same phone number, or the 
 | Cosmos Plan | Tropical Resort Lifestyle (MM2H) | email domain, phone |
 | GLP International Travel | GLP International (MM2H) | phone, office address |
 | Agensi Pekerjaan Ecoworks Solutions | Ecoworks Solutions (MM2H) | office address |
-| N.S Vision Marketing | N.S Vision (MM2H) | office address |
+| N.S Vision Marketing | N.S Vision (MM2H) | phone, office address |
+| Starcity Global | Starcity Global (MM2H) | office address |
 | Success Midwest | Objective Consultancy (MM2H) | office address |
 | Moore BZI | Moore Tour (MM2H) | office address |
 | CK Metro | CK Essential (MM2H) | phone |
@@ -61,6 +63,16 @@ The import derives these (same non-free email domain, same phone number, or the 
   - One PVIP email has no `@` (Agensi Aestar, `aestar.consultancy.hotmail.com`), so it is shown as text, not a link.
   - "Agensi Pekerjaan Titans Workforce" is printed without "Sdn. Bhd.".
   - One MOTAC postcode is `818000`.
+
+## Changes on 2026-12-14 (PVIP only)
+Source: `raw/agents/2026-12-14-imi-pvip-agencies.pdf` (PDF created 4 Dec 2026) against the 2026-10-12 one. Imported with `import-agents.py 2026-10-12 2026-12-14`: the MM2H data stays on the 2026-10-12 snapshots, not re-checked in this job.
+- **50 agencies up to 52.** None removed.
+- Added: no. 51 Starcity Global Sdn. Bhd. (Kepong, Kuala Lumpur) and no. 52 Semarak Bahagia Sdn. Bhd. (Kajang, Selangor).
+  - Starcity Global shares its office address (26-1 Jalan Metro Perdana Barat 3, Kepong) with Starcity Global (MM2H), MM2H860, valid to 1 Oct 2028. Different phone and email.
+  - Semarak Bahagia: no MM2H licence, and no shared email domain, phone or address with any listed company.
+- N.S Vision Marketing: phone 012-2081121 is now 019-3698313, the same number N.S Vision (MM2H) uses.
+- Kilat Jalur: email ikkilatjalur@gmail.com is now pvip.kilatjalur@gmail.com.
+- Unchanged: Cermat Ria (lormay@hotmail.com, as since 2026-10-12) and Agensi Aestar (`aestar.consultancy.hotmail.com`, still no `@`).
 
 ## Changes on 2026-10-12
 Source files: the `2026-10-12` snapshots against the `2026-10-01` ones.
@@ -85,4 +97,4 @@ Source files: the `2026-10-12` snapshots against the `2026-10-01` ones.
 ## Refresh
 1. Run `npm run agents:check`. It compares all three sources against the import and blocks nothing. On 2026-10-12 it failed with a Node TLS error (`UNABLE_TO_VERIFY_LEAF_SIGNATURE`) even with `--use-system-ca`; `curl` fetched all three sources without trouble, so snapshot with curl if it happens again.
 2. If any source changed: save new snapshots as `raw/agents/<today>-motac-mm2h-companies.json`, `<today>-mm2hgov-agencies.html` and `<today>-imi-pvip-agencies.pdf`. Never overwrite old snapshots.
-3. Run `python3 scripts/import-agents.py <today>`, review what it prints, update this page, then build.
+3. Run `python3 scripts/import-agents.py <today>` (or `<mm2h-date> <pvip-date>` when only one side was re-snapshotted), review what it prints, update this page, then build.
