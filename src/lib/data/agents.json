@@ -1,5 +1,5 @@
 {
- "checked": "2026-10-12",
+ "checked": "2026-12-14",
  "pvipChecked": "2026-12-14",
  "companies": [
   {
@@ -12,7 +12,7 @@
      "state": "Kuala Lumpur",
      "phone": "018-2544584",
      "email": [
-      "1achieverse@gmail.com"
+      "1achieversemm2h@gmail.com"
      ],
      "motac": [
       "2025-05-19",
@@ -183,6 +183,26 @@
    ],
    "pvip": null,
    "id": "aaliamm2h"
+  },
+  {
+   "name": "ABADI IMPIAN (MM2H) SDN BHD",
+   "mm2h": [
+    {
+     "licence": "MM2H978",
+     "office": "HQ",
+     "address": "NO. 38, TINGKAT 2, JALAN TELUK SISEK, 25000, KUANTAN, Pahang",
+     "state": "Pahang",
+     "phone": "012-3454977 / 0172881010",
+     "email": [],
+     "motac": [
+      "2026-09-04",
+      "2031-10-01"
+     ],
+     "mm2hgov": null
+    }
+   ],
+   "pvip": null,
+   "id": "abadiimpianmm2h"
   },
   {
    "name": "ABLE MIGRATION (MM2H) SDN. BHD.",
@@ -853,7 +873,7 @@
     {
      "licence": "MM2H869",
      "office": "HQ",
-     "address": "NO. 98, JALAN MIDAH 1, TAMAN MIDAH, CHERAS, 56000, KUALA LUMPUR, Wilayah Persekutuan Kuala Lumpur",
+     "address": "V03-03-21, DESIGNER OFFICE LINGKARAN SV, SUNWAY VELOCITY, 55100 W.P. KUALA LUMPUR, Wilayah Persekutuan Kuala Lumpur",
      "state": "Kuala Lumpur",
      "phone": "0166052468",
      "email": [
@@ -1022,21 +1042,18 @@
    "id": "borneovisionmm2h"
   },
   {
-   "name": "BP INTERNATIONAL (MM2H) SDN BHD",
+   "name": "BP INTERNATIONAL (MM2H) SDN. BHD.",
    "mm2h": [
     {
      "licence": "MM2H1053",
      "office": "HQ",
-     "address": "NO. 22-2, JALAN EQUINE 1E, TAMAN EQUINE, 43300, SERI KEMBANGAN, Selangor",
+     "address": "NO. 22-2, JALAN EQUINE 1E, TAMAN EQUINE, 43300 SERI KEMBANGAN, SELANGOR",
      "state": "Selangor",
-     "phone": "077730881",
+     "phone": "+60177192068",
      "email": [
       "alwyn8282@gmail.com"
      ],
-     "motac": [
-      "2025-12-12",
-      "2026-12-11"
-     ],
+     "motac": null,
      "mm2hgov": [
       "2025-12-12",
       "2026-12-11"
@@ -2083,7 +2100,7 @@
      ],
      "mm2hgov": [
       "2025-08-04",
-      "2026-08-03"
+      "2029-09-11"
      ]
     }
    ],
@@ -2270,8 +2287,8 @@
       "cheah@ezt.com.my"
      ],
      "motac": [
-      "2024-10-14",
-      "2026-10-13"
+      "2026-10-13",
+      "2027-10-13"
      ],
      "mm2hgov": [
       "2025-09-25",
@@ -2506,6 +2523,26 @@
    "id": "getsmm2h"
   },
   {
+   "name": "GLOBAL SUNSHINE (MM2H) SDN. BHD.",
+   "mm2h": [
+    {
+     "licence": "MM2H1044",
+     "office": "HQ",
+     "address": "BANGUNAN LIP SIN, NO.31, FIRST FLOOR MALL NO.2 LEBUH PERKAKA SATU SUNGAI DUA 11700 GEORGETOWN PULAU PINANG, Pulau Pinang",
+     "state": "Penang",
+     "phone": "0164001017",
+     "email": [],
+     "motac": [
+      "2026-12-02",
+      "2027-12-01"
+     ],
+     "mm2hgov": null
+    }
+   ],
+   "pvip": null,
+   "id": "globalsunshinemm2h"
+  },
+  {
    "name": "GLOBE HOME (MM2H) SDN BHD",
    "mm2h": [
     {
@@ -2518,8 +2555,8 @@
       "globehome.mm2h@gmail.com"
      ],
      "motac": [
-      "2025-11-10",
-      "2026-11-09"
+      "2026-11-10",
+      "2027-11-09"
      ],
      "mm2hgov": [
       "2025-11-10",
@@ -2689,21 +2726,18 @@
    "id": "goodlivingmm2h"
   },
   {
-   "name": "GPLEX (MM2H) SDN BHD",
+   "name": "GPLEX (MM2H) SDN. BHD.",
    "mm2h": [
     {
      "licence": "MM2H1039",
      "office": "HQ",
-     "address": "ZENITH CORPORATE PARK, UNIT 50-G, BLOCK D, NO. 1, JALAN SS 7/26, KELANA JAYA, 47301, PETALING JAYA, Selangor",
+     "address": "ZENITH CORPORATE PARK, UNIT 50-G, BLOCK D, NO. 1, JALAN SS 7/26, 47301 PETALING JAYA, SELANGOR",
      "state": "Selangor",
-     "phone": "0378000710",
+     "phone": "+60378000710",
      "email": [
       "sharon@googolplex.com.my"
      ],
-     "motac": [
-      "2025-12-12",
-      "2026-12-11"
-     ],
+     "motac": null,
      "mm2hgov": [
       "2025-12-12",
       "2026-12-11"
@@ -2852,7 +2886,7 @@
      ],
      "motac": [
       "2024-10-02",
-      "2026-12-01"
+      "2028-12-01"
      ],
      "mm2hgov": [
       "2025-12-02",
@@ -2869,8 +2903,8 @@
     {
      "licence": "MM2H887",
      "office": "HQ",
-     "address": "SUITE E-8-4, BLOCK E, PLAZA MONT KIARA NO. 2, JALAN KIARA MONT KIARA, 50480 KUALA LUMPUR WP KUALA LUMPUR, Wilayah Persekutuan Kuala Lumpur",
-     "state": "Kuala Lumpur",
+     "address": "SUITE 3A45, LEVEL 3A BLOCK A2 LEISURE COMMERCE SQUARE, JALAN PJS 8/9, 46150 PETALING JAYA SELANGOR, Selangor",
+     "state": "Selangor",
      "phone": "03-62065533 / 011-55552648",
      "email": [
       "harvestman.mm2h@gmail.com"
@@ -2919,15 +2953,15 @@
     {
      "licence": "MM2H1059",
      "office": "HQ",
-     "address": "NO. A-3-22, BLOCK A, PUSAT KOMERSIAL BAYU TASIK, PERSIARAN SOUTHKEY 1, KOTA SOUTHKEY, 80150 JOHOR BAHRU, JOHOR, Johor",
+     "address": "NO. 1-3-22, BLOCK A, PUSAT KOMERSIAL BAYU TASIK, PERSIARAN SOUTHKEY 1, KOTA SOUTHKEY, 80150 JOHOR BAHRU, JOHOR, Johor",
      "state": "Johor",
-     "phone": "016-7132968",
+     "phone": "016-7132968 / 011-11188389",
      "email": [
       "jiayi@hhqmm2h.com.my"
      ],
      "motac": [
       "2025-11-13",
-      "2026-11-12"
+      "2031-11-12"
      ],
      "mm2hgov": [
       "2025-11-13",
@@ -3234,7 +3268,16 @@
     }
    ],
    "pvip": null,
-   "id": "integromysecondhomemm2h"
+   "id": "integromysecondhomemm2h",
+   "related": [
+    {
+     "id": "kericommm2h",
+     "name": "KERICOM (MM2H) SDN. BHD.",
+     "shared": [
+      "phone number"
+     ]
+    }
+   ]
   },
   {
    "name": "INTRASOURCE (MM2H) SDN. BHD.",
@@ -3532,26 +3575,6 @@
    "id": "jvvinternationalmm2h"
   },
   {
-   "name": "JW CONSULTANCY (MM2H) SDN. BHD.",
-   "mm2h": [
-    {
-     "licence": "MM2H970",
-     "office": "HQ",
-     "address": "NO. 1, LORONG SG. RASA 27A 41300 KLANG, Selangor",
-     "state": "Selangor",
-     "phone": "013-5823888",
-     "email": [],
-     "motac": [
-      "2025-12-12",
-      "2026-12-11"
-     ],
-     "mm2hgov": null
-    }
-   ],
-   "pvip": null,
-   "id": "jwconsultancymm2h"
-  },
-  {
    "name": "JWZ (MM2H) SDN BHD",
    "mm2h": [
     {
@@ -3564,8 +3587,8 @@
       "whc0103@gmail.com"
      ],
      "motac": [
-      "2025-10-13",
-      "2026-10-12"
+      "2026-10-20",
+      "2027-10-20"
      ],
      "mm2hgov": [
       "2025-10-13",
@@ -3602,21 +3625,18 @@
    "id": "kcontecgatewaymm2h"
   },
   {
-   "name": "KAI MAN (MM2H) SDN BHD",
+   "name": "KAI MAN (MM2H) SDN. BHD.",
    "mm2h": [
     {
      "licence": "MM2H1018",
      "office": "HQ",
-     "address": "F-3A-18, IOI BOULEVARD, JALAN KENARI 5, BANDAR PUCHONG JAYA, 47170, PUCHONG, Selangor",
+     "address": "F-3A-18, IOI BOULEVARD,, JALAN KENARI 5, BANDAR PUCHONG JAYA,, 47170 PUCHONG, SELANGOR",
      "state": "Selangor",
-     "phone": "013-3556175",
+     "phone": "+60133556175",
      "email": [
       "kaiman.mm2h@gmail.com"
      ],
-     "motac": [
-      "2025-10-16",
-      "2026-10-15"
-     ],
+     "motac": null,
      "mm2hgov": [
       "2025-10-16",
       "2026-10-15"
@@ -3632,16 +3652,13 @@
     {
      "licence": "MM2H1043",
      "office": "HQ",
-     "address": "NO. 15 JALAN 15/48A SENTUL RAYA, OFF JALAN SENTUL, 51000 KUALA LUMPUR, Wilayah Persekutuan Kuala Lumpur",
+     "address": "NO. 15 JALAN 15/48A SENTUL RAYA, OFF JALAN SENTUL, 51000 KUALA LUMPUR, WP KUALA LUMPUR",
      "state": "Kuala Lumpur",
-     "phone": null,
+     "phone": "+601111111111",
      "email": [
       "info.kericom@gmail.com"
      ],
-     "motac": [
-      "2025-11-14",
-      "2026-11-13"
-     ],
+     "motac": null,
      "mm2hgov": [
       "2025-11-14",
       "2026-11-13"
@@ -3649,7 +3666,16 @@
     }
    ],
    "pvip": null,
-   "id": "kericommm2h"
+   "id": "kericommm2h",
+   "related": [
+    {
+     "id": "integromysecondhomemm2h",
+     "name": "INTEGRO MY SECOND HOME (MM2H) SDN. BHD.",
+     "shared": [
+      "phone number"
+     ]
+    }
+   ]
   },
   {
    "name": "KIATING (MM2H) SDN BHD",
@@ -3665,7 +3691,7 @@
      ],
      "motac": [
       "2024-12-26",
-      "2026-12-25"
+      "2027-11-26"
      ],
      "mm2hgov": [
       "2024-12-26",
@@ -3774,21 +3800,18 @@
    "id": "landlordshomesmm2h"
   },
   {
-   "name": "LARAS CONSULTANT (MM2H) SDN BHD",
+   "name": "LARAS CONSULTANT (MM2H) SDN. BHD.",
    "mm2h": [
     {
-     "licence": "MM2H 1023",
+     "licence": "MM2H1023",
      "office": "HQ",
-     "address": "19-1 & 19-2, PLAZA DANAU 2, JALAN 5/109F, TAMAN DANAU DESA, OFF JALAN KLANG LAMA, 58100, KUALA LUMPUR, Wilayah Persekutuan Kuala Lumpur",
+     "address": "19-1 & 19-2, PLAZA DANAU 2, JALAN 5/109F,, TAMAN DANAU DESA, OFF JALAN KLANG LAMA,, 58100 KUALA LUMPUR, WP KUALA LUMPUR",
      "state": "Kuala Lumpur",
-     "phone": "0178977822 / 0124609313",
+     "phone": "+60178977822",
      "email": [
       "sianghong.business@gmail.com"
      ],
-     "motac": [
-      "2025-11-14",
-      "2026-11-13"
-     ],
+     "motac": null,
      "mm2hgov": [
       "2025-11-14",
       "2026-11-13"
@@ -3812,7 +3835,7 @@
      ],
      "motac": [
       "2024-12-18",
-      "2026-12-17"
+      "2028-12-17"
      ],
      "mm2hgov": [
       "2024-12-18",
@@ -3840,8 +3863,8 @@
       "2029-01-22"
      ],
      "mm2hgov": [
-      "2025-01-23",
-      "2029-01-07"
+      "2026-01-08",
+      "2029-01-22"
      ]
     }
    ],
@@ -4197,8 +4220,8 @@
       "2031-08-28"
      ],
      "mm2hgov": [
-      "2025-08-21",
-      "2026-08-20"
+      "2026-08-28",
+      "2031-08-28"
      ]
     }
    ],
@@ -4336,16 +4359,13 @@
     {
      "licence": "MM2H1073",
      "office": "HQ",
-     "address": "UNIT NO.3A18 (LOBBY 4) BLOCK A, DAMANSARA INTAN NO.1, JALAN SS20/27 47400 PETALING JAYA, Selangor",
+     "address": "UNIT NO.3A18 (LOBBY 4) BLOCK A, DAMANSARA INTAN, NO.1, JALAN SS20/27, 47400 PETALING JAYA, SELANGOR",
      "state": "Selangor",
-     "phone": "012-2323227",
+     "phone": "+60122323227",
      "email": [
       "jackpang@mice.net.my"
      ],
-     "motac": [
-      "2025-11-19",
-      "2026-11-18"
-     ],
+     "motac": null,
      "mm2hgov": [
       "2025-11-19",
       "2026-11-18"
@@ -4369,18 +4389,21 @@
    "id": "millaspvip"
   },
   {
-   "name": "MISSION (MM2H) SDN. BHD.",
+   "name": "MISSION (MM2H) SDN BHD",
    "mm2h": [
     {
-     "licence": "MM2H1015",
+     "licence": "MM2H 1015",
      "office": "HQ",
-     "address": "T002, LEVEL 3, SUNGEI WANG PLAZA, JALAN BUKIT BINTANG,, 55100 KUALA LUMPUR, WP KUALA LUMPUR",
+     "address": "T002, LEVEL 3, SUNGEI WANG PLAZA, JALAN BUKIT BINTANG, 55100, Wilayah Persekutuan Kuala Lumpur",
      "state": "Kuala Lumpur",
-     "phone": "+60386053368",
+     "phone": "03-86053368",
      "email": [
       "info@missiontours.com.my"
      ],
-     "motac": null,
+     "motac": [
+      "2026-10-16",
+      "2027-10-16"
+     ],
      "mm2hgov": [
       "2025-08-19",
       "2026-08-18"
@@ -4478,16 +4501,13 @@
     {
      "licence": "MM2H1049",
      "office": "HQ",
-     "address": "A108 BLOCK A PERDANA EXCLUSIVE, NO.15 JALAN PJU 8/1 BANDAR DAMANSARA PERDANA 47820 PETALING JAYA, Selangor",
+     "address": "A108 BLOCK A PERDANA EXCLUSIVE, NO.15 JALAN PJU 8/1 BANDAR DAMANSARA PERDANA, 47820 PETALING JAYA, SELANGOR",
      "state": "Selangor",
-     "phone": "012-6329931",
+     "phone": "+60126329931",
      "email": [
       "mng3218@hotmail.com"
      ],
-     "motac": [
-      "2025-11-11",
-      "2026-11-10"
-     ],
+     "motac": null,
      "mm2hgov": [
       "2025-11-11",
       "2026-11-10"
@@ -4701,26 +4721,6 @@
    ]
   },
   {
-   "name": "MY LIVING HOPE(MM2H) SDN. BHD",
-   "mm2h": [
-    {
-     "licence": "MM2H 0463",
-     "office": "HQ",
-     "address": "Lot 156, Tingkat 2, Blok R, Alamesra Plaza Permai, Jalan Sulaman, 88450 Kota Kinabalu, Sabah",
-     "state": "Sabah",
-     "phone": "088-492431, 012-8310319",
-     "email": [],
-     "motac": [
-      "2023-11-06",
-      "2026-11-04"
-     ],
-     "mm2hgov": null
-    }
-   ],
-   "pvip": null,
-   "id": "mylivinghopemm2h"
-  },
-  {
    "name": "MY MALAYA (MM2H) SDN. BHD.",
    "mm2h": [
     {
@@ -4854,6 +4854,26 @@
      ]
     }
    ]
+  },
+  {
+   "name": "MY RUMAH (MM2H) SDN BHD",
+   "mm2h": [
+    {
+     "licence": "MM2H1097",
+     "office": "HQ",
+     "address": "UNIT NO. 1B & 1D, 1.01-4.01 KOMTAR JALAN PENANG, 10000 GEORGETOWN, PULAU PINANG, Pulau Pinang",
+     "state": "Penang",
+     "phone": "0165931094",
+     "email": [],
+     "motac": [
+      "2026-11-19",
+      "2027-11-18"
+     ],
+     "mm2hgov": null
+    }
+   ],
+   "pvip": null,
+   "id": "myrumahmm2h"
   },
   {
    "name": "MY SECOND HOME LEISURE (MM2H) SDN. BHD.",
@@ -5156,7 +5176,7 @@
      ],
      "motac": [
       "2024-12-24",
-      "2026-12-23"
+      "2029-12-23"
      ],
      "mm2hgov": [
       "2024-12-24",
@@ -5495,6 +5515,26 @@
    ],
    "pvip": null,
    "id": "perfecthomesmm2h"
+  },
+  {
+   "name": "PERMEC HOLDING (MM2H) SDN.BHD.",
+   "mm2h": [
+    {
+     "licence": "MM2H1092",
+     "office": "HQ",
+     "address": "1960-E, JALAN STADIUM, 05100 ALOR SETAR, KEDAH, Kedah",
+     "state": "Kedah",
+     "phone": "013-5366706",
+     "email": [],
+     "motac": [
+      "2026-10-22",
+      "2027-10-21"
+     ],
+     "mm2hgov": null
+    }
+   ],
+   "pvip": null,
+   "id": "permecholdingmm2h"
   },
   {
    "name": "PG LAND LEISURE HOME (MM2H) SDN. BHD.",
@@ -6201,8 +6241,8 @@
      "phone": "012-3835032",
      "email": [],
      "motac": [
-      "2025-11-11",
-      "2026-11-10"
+      "2026-11-17",
+      "2027-11-17"
      ],
      "mm2hgov": null
     }
@@ -6762,7 +6802,7 @@
      ],
      "motac": [
       "2024-12-23",
-      "2027-01-12"
+      "2028-01-12"
      ],
      "mm2hgov": [
       "2024-12-23",
@@ -7095,12 +7135,12 @@
       "admin@wodemm2h.com"
      ],
      "motac": [
-      "2025-10-28",
-      "2026-10-27"
+      "2026-10-12",
+      "2027-10-27"
      ],
      "mm2hgov": [
-      "2025-10-28",
-      "2026-10-27"
+      "2026-10-12",
+      "2027-10-27"
      ]
     }
    ],

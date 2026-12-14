@@ -6,8 +6,8 @@ AI-maintained. Every figure below cites a file in `raw/agents/`. Pages: `/agents
 
 | Programme | Register | Publisher | Snapshot | Entries |
 |---|---|---|---|---|
-| MM2H (primary) | [Licensed MM2H Company](https://www.motac.gov.my/en/kategori-semakan-new/licensed-mm2h-company/) on motac.gov.my | MOTAC | `raw/agents/2026-10-12-motac-mm2h-companies.json` | 253 licences |
-| MM2H (cross-check) | [Licensed MM2H Companies](https://www.mm2h.gov.my/agencies) on mm2h.gov.my | MOTAC | `raw/agents/2026-10-12-mm2hgov-agencies.html` | 248 licences, with emails |
+| MM2H (primary) | [Licensed MM2H Company](https://www.motac.gov.my/en/kategori-semakan-new/licensed-mm2h-company/) on motac.gov.my | MOTAC | `raw/agents/2026-12-14-motac-mm2h-companies.json` | 249 licences |
+| MM2H (cross-check) | [Licensed MM2H Companies](https://www.mm2h.gov.my/agencies) on mm2h.gov.my | MOTAC | `raw/agents/2026-12-14-mm2hgov-agencies.html` | 248 licences, with emails |
 | PVIP | [Authorised PVIP Application Agencies (PDF)](https://imigresen-online.imi.gov.my/eservices/doc/AUTHORISED_MALAYSIA_PREMIUM_VISA_PROGRAMME_AGENCIES.pdf) | Immigration Department | `raw/agents/2026-12-14-imi-pvip-agencies.pdf` (PDF dated 4 Dec 2026) | 52 agencies |
 | S-MM2H | Not included yet | Sarawak Tourism | | |
 
@@ -64,8 +64,27 @@ The import derives these (same non-free email domain, same phone number, or the 
   - "Agensi Pekerjaan Titans Workforce" is printed without "Sdn. Bhd.".
   - One MOTAC postcode is `818000`.
 
-## Changes on 2026-12-14 (PVIP only)
-Source: `raw/agents/2026-12-14-imi-pvip-agencies.pdf` (PDF created 4 Dec 2026) against the 2026-10-12 one. Imported with `import-agents.py 2026-10-12 2026-12-14`: the MM2H data stays on the 2026-10-12 snapshots, not re-checked in this job.
+## Changes on 2026-12-14 (MM2H)
+Source files: `raw/agents/2026-12-14-motac-mm2h-companies.json` and `raw/agents/2026-12-14-mm2hgov-agencies.html`, compared with the `2026-10-12` ones. Imported with `import-agents.py 2026-12-14`, so PVIP is re-imported from the same PDF and is unchanged (52 agencies).
+- **motac.gov.my: 253 licences down to 249.** mm2h.gov.my still has 248, and its footer still says "Last Update: 10/02/2026".
+- **Off motac.gov.my (9):**
+  - Two are gone from both lists: My Living Hope (MM2H 0463, expired 4 Nov 2026) and JW Consultancy (MM2H970, expired 11 Dec 2026).
+  - Seven are still on mm2h.gov.my only, all expired between 15 Oct and 11 Dec 2026: Kai Man, Laras Consultant, GPlex, Kericom, MNG Resources, BP International and Mice Holidays. The site shows them as Expired.
+- **Newly on motac.gov.my (5):**
+  - Global Sunshine (MM2H1044), Permec Holding (MM2H1092) and My Rumah (MM2H1097) are new.
+  - Mission (MM2H 1015) is renewed to 16 Oct 2027 and was previously expired.
+  - Abadi Impian (MM2H978) is back, valid to 1 Oct 2031.
+- **Renewed on motac.gov.my (11):** SL-Silva, Globe Home, JWZ, HHQ Advisory, Wode, UHY, Harmonic, EZT Land & Property Service, LBF Consultancy, Kiating and New Haisi Home.
+- **Contact details changed:**
+  - Aurora moved from Taman Midah, Cheras, to Sunway Velocity, KL.
+  - Harvestman moved from Mont Kiara, KL, to Leisure Commerce Square, Petaling Jaya, so its state filter is now Selangor.
+  - HHQ Advisory's unit is now 1-3-22 (was A-3-22), and it added the phone 011-11188389.
+  - 1 Achieverse's email is now 1achieversemm2h@gmail.com.
+- GET EMPOWER (MM2H1065) expired on 10 Dec 2026 and is still only on mm2h.gov.my.
+- Kericom's phone on mm2h.gov.my is printed as `+601111111111`, an obvious placeholder, and is shown as printed.
+
+## Changes on 2026-12-14 (PVIP)
+Source: `raw/agents/2026-12-14-imi-pvip-agencies.pdf` (PDF created 4 Dec 2026) against the 2026-10-12 one. This was first imported with `import-agents.py 2026-10-12 2026-12-14`. The MM2H refresh above re-imported it the same day with no change.
 - **50 agencies up to 52.** None removed.
 - Added: no. 51 Starcity Global Sdn. Bhd. (Kepong, Kuala Lumpur) and no. 52 Semarak Bahagia Sdn. Bhd. (Kajang, Selangor).
   - Starcity Global shares its office address (26-1 Jalan Metro Perdana Barat 3, Kepong) with Starcity Global (MM2H), MM2H860, valid to 1 Oct 2028. Different phone and email.
